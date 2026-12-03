@@ -1,2 +1,7 @@
 package br.com.agencia.model;
-public interface MetodoPagamento { boolean processarPagamento(double valor); String getDescricao(); }
+
+public interface MetodoPagamento {
+    boolean processarPagamento(double valor);
+
+    String getDescricao();
+}

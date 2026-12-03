@@ -1,2 +1,7 @@
 package br.com.agencia.model;
-public interface ServicoContratavel { String getDescricaoServico(); double getPreco(); }
+
+public interface ServicoContratavel {
+    String getDescricaoServico();
+
+    double getPreco();
+}
