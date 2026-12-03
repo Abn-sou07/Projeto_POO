@@ -7,7 +7,7 @@ import jakarta.persistence.*;
 public class CartaoCredito extends FormaPagamento {
     @Column(nullable = true, length = 4)
     private String numeroCartao;
-    @Column(nullable = false, length = 100)
+    @Column(nullable = true, length = 100)
     private String nomeTitular;
 
     protected CartaoCredito() {
